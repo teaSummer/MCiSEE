@@ -444,6 +444,11 @@
                 "desc": "在浏览器中将照片、角色立绘或图案转换为 64×64 皮肤，可旋转预览并下载 PNG。"
             },
             {
+                "name": "MCSkinTools 图片转皮肤",
+                "url": "https://mcskintools.com/image-to-minecraft-skin",
+                "desc": "AI 将参考图转换为 64×64 Minecraft 皮肤；欢迎点数可用于生成和 3D 预览，完整 PNG 下载需付费。"
+            },
+            {
                 "name": "皮肤改色器",
                 "url": "https://www.mcskinrecolor.com"
             },
