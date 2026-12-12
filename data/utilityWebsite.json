@@ -395,6 +395,11 @@
                 "url": "https://www.chunker.app"
             },
             {
+                "name": "WorldSwitch",
+                "url": "https://worldswitchapp.com",
+                "desc": "Java版 ↔ 基岩版存档转换器，浏览器上传即可在线转换，无需安装软件\n在其公开的 MCCB 基准测试中转换保真度领先，保留箱子与玩家物品栏及可兼容的实体；70MB 以内存档的服务器处理多在一分钟内完成（不含上传与下载），且可免费、免注册使用"
+            },
+            {
                 "name": "地图查看网站",
                 "url": "https://www.chunkbase.com"
             },
